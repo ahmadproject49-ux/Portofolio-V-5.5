@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khaerul Ahmad Ejasaputra — Portofolio+ 5.6</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portofolio resmi Khaerul Ahmad Ejasaputra — Web developer, fotografer, pendiri ahmd project and development, dan kreator aplikasi RakAman.id.">
+    <meta name="keywords" content="Khaerul Ahmad Ejasaputra, ahmd project, RakAman.id, Naskahpublik, fotografer, web developer, portfolio Indonesia">
+    <meta name="author" content="Khaerul Ahmad Ejasaputra">
+    <meta name="theme-color" content="#05060d">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Khaerul Ahmad Ejasaputra — Portofolio+ 5.6">
+    <meta property="og:description" content="Web developer, fotografer, dan kreator aplikasi RakAman.id.">
+
+    <!-- Google Fonts (matched to reference: Plus Jakarta Sans + JetBrains Mono) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Preload hero profile image -->
+    <link rel="preload" href="eeyja2.jpg" as="image">
+
+    <!-- Stylesheet & Script -->
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <!-- Top Gradient Scroll Progress Bar -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Accessible Skip Link -->
+    <a href="#main-content" class="skip-link">Lewati ke konten</a>
+
+    <!-- Native Top-Layer Lightbox Dialog (Certificates & Gallery) -->
+    <dialog id="mediaDialog" class="media-dialog" closedby="any" aria-labelledby="mediaDialogTitle">
+        <div class="media-dialog-frame">
+            <div class="media-dialog-bar">
+                <div class="media-dialog-meta">
+                    <span class="dialog-status-dot" aria-hidden="true"></span>
+                    <h2 id="mediaDialogTitle" class="media-dialog-title">Pratinjau</h2>
+                </div>
+                <form method="dialog">
+                    <button type="submit" class="media-dialog-close" id="mediaDialogClose" aria-label="Tutup pratinjau" autofocus>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                            <path d="M18 6L6 18M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+            <div class="media-dialog-body">
+                <img src="" alt="" id="mediaDialogImg">
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Sticky Floating Pill Header -->
+    <header class="site-header" id="siteHeader">
+        <nav class="nav-shell" aria-label="Navigasi utama">
+            <a class="brand" href="#top" aria-label="Khaerul Ahmad Ejasaputra, ke beranda">
+                <span class="brand-mark" aria-hidden="true">AE</span>
+                <span class="brand-text">Portofolio+<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a class="active" href="#top">About</a>
+                <a href="#journey">Journey</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#proyek">Project</a>
+                <a href="#kontak">Contact</a>
+            </div>
+
+            <div class="mobile-menu">
+                <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Buka menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mobile-menu-panel" class="menu-panel" aria-label="Navigasi seluler" hidden>
+                    <a href="#top">About</a>
+                    <a href="#journey">Journey</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#proyek">Project</a>
+                    <a href="#kontak">Contact</a>
+                </nav>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ══════════════════════════════════════════
+             HERO SECTION
+        ══════════════════════════════════════════ -->
+        <section id="top" class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="hero-eyebrow">Welcome to my world</p>
+                <h1 id="hero-title" class="hero-title">
+                    Hello,<br/>I'm <em>Khaerul</em><span class="hero-period">.</span>
+                </h1>
+                <p class="hero-role">Web Developer &amp; Serial Creator</p>
+                <p class="hero-intro">
+                    Seorang Pelajar dengan impian besar menjadi pilot — terus mengeksplorasi dunia kode, fotografi visual, dan kolaborasi AI untuk menciptakan pengalaman digital yang bermakna dan berdampak nyata.
+                </p>
+                <div class="hero-actions">
+                    <a class="hero-btn hero-btn-primary" href="#proyek">
+                        Lihat karya <span aria-hidden="true">↗</span>
+                    </a>
+                    <a class="hero-btn hero-btn-outline" href="#kontak">
+                        Hubungi saya
+                    </a>
+                </div>
+                <div class="hero-tagline">
+                    <span aria-hidden="true"></span>
+                    <p>Creativity meets code</p>
+                </div>
+            </div>
+
+            <div class="hero-art" data-parallax="0.12">
+                <div class="portrait-stage">
+                    <div class="portrait-glow portrait-glow-a" aria-hidden="true"></div>
+                    <div class="portrait-glow portrait-glow-b" aria-hidden="true"></div>
+                    <div class="strike-flash strike-flash-0" style="animation-duration:4.2s;animation-delay:0.4s" aria-hidden="true"></div>
+                    <div class="strike-flash strike-flash-1" style="animation-duration:4.2s;animation-delay:2.5s" aria-hidden="true"></div>
+
+                    <!-- Concentric Rotating Seal Rings -->
+                    <svg class="portrait-seal" viewBox="0 0 500 680" aria-hidden="true">
+                        <circle cx="250" cy="320" r="222" fill="none" stroke="#3b9bff" stroke-width="1.2" opacity="0.28"/>
+                        <circle class="spin-slow" cx="250" cy="320" r="192" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="90 24 30 30 60 26" opacity="0.52"/>
+                        <circle class="spin-rev" cx="250" cy="320" r="158" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="3 12" opacity="0.48"/>
+                    </svg>
+
+                    <!-- Back Electric Lightning Bolts -->
+                    <svg class="portrait-bolts portrait-bolts-back" viewBox="0 0 500 680" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                        <g class="bolt bolt-strike" style="animation-duration:4.2s;animation-delay:0.4s">
+                            <g>
+                                <path d="M130 -40 L122 10 L114 60 L102 112 L94 162 L74 210 L86 258 L112 310 L76 355 L64 405 L72 455 L64 505 L50 555 L58 600" class="bolt-glow" stroke-width="11"/>
+                                <path d="M130 -40 L122 10 L114 60 L102 112 L94 162 L74 210 L86 258 L112 310 L76 355 L64 405 L72 455 L64 505 L50 555 L58 600" class="bolt-core" stroke-width="2.2"/>
+                            </g>
+                            <g>
+                                <path d="M76 355 L50 370 L30 392 L8 408 L-16 420" class="bolt-glow" stroke-width="7"/>
+                                <path d="M76 355 L50 370 L30 392 L8 408 L-16 420" class="bolt-core" stroke-width="1.6"/>
+                            </g>
+                            <g>
+                                <path d="M102 112 L130 128 L138 164 L164 182 L188 198" class="bolt-glow" stroke-width="7"/>
+                                <path d="M102 112 L130 128 L138 164 L164 182 L188 198" class="bolt-core" stroke-width="1.6"/>
+                            </g>
+                        </g>
+                        <g class="bolt bolt-strike" style="animation-duration:4.2s;animation-delay:2.5s">
+                            <g>
+                                <path d="M372 -40 L386 12 L398 62 L384 114 L408 162 L414 210 L430 258 L414 308 L386 360 L404 408 L452 448 L424 498 L444 548 L446 600" class="bolt-glow" stroke-width="11"/>
+                                <path d="M372 -40 L386 12 L398 62 L384 114 L408 162 L414 210 L430 258 L414 308 L386 360 L404 408 L452 448 L424 498 L444 548 L446 600" class="bolt-core" stroke-width="2.2"/>
+                            </g>
+                            <g>
+                                <path d="M404 408 L430 422 L454 446 L484 452 L512 474" class="bolt-glow" stroke-width="7"/>
+                                <path d="M404 408 L430 422 L454 446 L484 452 L512 474" class="bolt-core" stroke-width="1.6"/>
+                            </g>
+                            <g>
+                                <path d="M386 360 L368 382 L338 390 L330 420 L306 436" class="bolt-glow" stroke-width="7"/>
+                                <path d="M386 360 L368 382 L338 390 L330 420 L306 436" class="bolt-core" stroke-width="1.6"/>
+                            </g>
+                        </g>
+                    </svg>
+
+                    <!-- Shockwave Pulses -->
+                    <div class="shockwave" style="animation-delay:0.4s" aria-hidden="true"></div>
+                    <div class="shockwave" style="animation-delay:2.5s" aria-hidden="true"></div>
+
+                    <!-- Glowing Pedestal Base -->
+                    <div class="platform-halo" aria-hidden="true"></div>
+                    <div class="platform-base" aria-hidden="true"></div>
+                    <div class="platform-top" aria-hidden="true"></div>
+
+                    <!-- Floating Framed Portrait (eeyja2.jpg) -->
+                    <div class="portrait-figure">
+                        <div class="portrait-portal-glow" aria-hidden="true"></div>
+                        <div class="portrait-portal">
+                            <img src="eeyja2.jpg" alt="Khaerul Ahmad Ejasaputra" class="portrait-photo" fetchpriority="high" decoding="async">
+                            <div class="portrait-portal-vignette" aria-hidden="true"></div>
+                        </div>
+                    </div>
+
+                    <!-- Front Crackle Arcs & Rising Embers -->
+                    <svg class="portrait-bolts portrait-bolts-front" viewBox="0 0 500 680" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                        <g class="bolt bolt-crackle" style="animation-duration:1.8s;animation-delay:0s">
+                            <path d="M88 260 L74 242 L68 220 L54 204 L32 198 L24 176 L10 156" class="bolt-glow" stroke-width="6"/>
+                            <path d="M88 260 L74 242 L68 220 L54 204 L32 198 L24 176 L10 156" class="bolt-core" stroke-width="1.2"/>
+                        </g>
+                        <g class="bolt bolt-crackle" style="animation-duration:2.0s;animation-delay:0.7s">
+                            <path d="M412 248 L428 232 L446 226 L442 196 L466 192 L478 168 L492 152" class="bolt-glow" stroke-width="6"/>
+                            <path d="M412 248 L428 232 L446 226 L442 196 L466 192 L478 168 L492 152" class="bolt-core" stroke-width="1.2"/>
+                        </g>
+                        <g class="bolt bolt-crackle" style="animation-duration:2.3s;animation-delay:1.2s">
+                            <path d="M78 440 L64 426 L48 422 L36 408 L18 400 L6 388" class="bolt-glow" stroke-width="5.5"/>
+                            <path d="M78 440 L64 426 L48 422 L36 408 L18 400 L6 388" class="bolt-core" stroke-width="1.1"/>
+                        </g>
+                        <g class="bolt bolt-crackle" style="animation-duration:2.1s;animation-delay:0.4s">
+                            <path d="M422 448 L438 444 L448 426 L466 422 L476 406 L494 402" class="bolt-glow" stroke-width="5.5"/>
+                            <path d="M422 448 L438 444 L448 426 L466 422 L476 406 L494 402" class="bolt-core" stroke-width="1.1"/>
+                        </g>
+                        <g class="embers">
+                            <circle class="ember" cx="72" cy="560" r="3" style="animation-duration:2.6s;animation-delay:0s"/>
+                            <circle class="ember" cx="128" cy="596" r="2" style="animation-duration:3.1s;animation-delay:0.8s"/>
+                            <circle class="ember" cx="198" cy="608" r="2" style="animation-duration:2.4s;animation-delay:1.6s"/>
+                            <circle class="ember" cx="300" cy="610" r="3" style="animation-duration:2.9s;animation-delay:0.4s"/>
+                            <circle class="ember" cx="372" cy="598" r="2" style="animation-duration:3.3s;animation-delay:1.2s"/>
+                            <circle class="ember" cx="430" cy="565" r="2" style="animation-duration:2.7s;animation-delay:2s"/>
+                            <circle class="ember" cx="250" cy="614" r="3" style="animation-duration:3.5s;animation-delay:2.6s"/>
+                            <circle class="ember" cx="95" cy="588" r="2" style="animation-duration:3s;animation-delay:1.9s"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════════════════════════
+             ELECTRIC BLUE MARQUEE BAND
+        ══════════════════════════════════════════ -->
+        <div class="marquee" aria-label="Keahlian utama" data-reveal="zoom">
+            <div class="marquee-track">
+                <span>Web Developer <b>✳</b></span>
+                <span>Photographer <b>✳</b></span>
+                <span>RakAman.id Creator <b>✳</b></span>
+                <span>AI Collaborator <b>✳</b></span>
+                <span>ahmd project <b>✳</b></span>
+                <span>Naskahpublik <b>✳</b></span>
+                <span>Web Developer <b>✳</b></span>
+                <span>Photographer <b>✳</b></span>
+                <span>RakAman.id Creator <b>✳</b></span>
+                <span>AI Collaborator <b>✳</b></span>
+                <span>ahmd project <b>✳</b></span>
+                <span>Naskahpublik <b>✳</b></span>
+            </div>
+        </div>
+
+        <!-- ══════════════════════════════════════════
+             01 / JOURNEY & EXPERIENCE
+        ══════════════════════════════════════════ -->
+        <section id="journey" class="intro-section experience-section content-section" aria-labelledby="journey-title">
+            <p class="section-index" data-reveal="left">01 / Journey</p>
+            <div class="experience-content">
+                <h2 id="journey-title" data-reveal="blur" style="--reveal-delay:120ms">
+                    CODING &amp;<br/><span>JOURNEY.</span>
+                </h2>
+
+                <div class="experience-list">
+                    <!-- 01 -->
+                    <article class="experience-card">
+                        <div class="experience-media" data-reveal="left">
+                            <img src="desain tanpa judul.jpg" alt="Sesi merancang kode website pertama Khaerul Ahmad Ejasaputra" class="experience-photo" loading="lazy" decoding="async">
+                        </div>
+                        <div class="experience-meta" data-reveal="right" style="--reveal-delay:150ms">
+                            <p class="experience-index">01 / (Awal Kelas 7 SMP)</p>
+                            <h3>Impian Pilot &amp; Langkah Pertama di Dunia Kode</h3>
+                            <p class="experience-role">Self-Taught Explorer</p>
+                            <p class="experience-desc">
+                                Berawal dari impian besar menjadi pilot, saya justru jatuh cinta pada dunia pemrograman dan teknologi. Bermodalkan semangat "coba-coba aja" di kelas 7, saya mulai belajar mandiri hingga berhasil menciptakan beberapa website pertama di kelas 8 SMP.
+                            </p>
+                            <ul class="experience-tags">
+                                <li>Web Development</li>
+                                <li>Fotografi</li>
+                                <li>Pilot Dream</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- 02 -->
+                    <article class="experience-card">
+                        <div class="experience-media" data-reveal="right">
+                            <img src="3.jpg" alt="Sesi pengembangan aplikasi dan kolaborasi AI" class="experience-photo" loading="lazy" decoding="async">
+                        </div>
+                        <div class="experience-meta" data-reveal="left" style="--reveal-delay:150ms">
+                            <p class="experience-index">02 / (Kelas 8 SMP — Kolaborasi AI)</p>
+                            <h3>Lahirnya RakAman.id &amp; Karya Tulis Ilmiah</h3>
+                            <p class="experience-role">Creator &amp; Researcher</p>
+                            <p class="experience-desc">
+                                Seiring perkembangan AI, saya berkolaborasi mewujudkan aplikasi nyata pertama yang dapat diunduh: RakAman.id — asisten digital pelacak kedaluwarsa untuk mengurangi food waste. Saya juga menyusun karya tulis ilmiah berjudul <em>"Efektivitas Penggunaan Aplikasi RakAman.id Sebagai Asisten Digital Untuk Mengurangi Food Waste Kerugian Finansial"</em>.
+                            </p>
+                            <ul class="experience-tags">
+                                <li>AI Collaboration</li>
+                                <li>Real App</li>
+                                <li>Karya Ilmiah</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- 03 -->
+                    <article class="experience-card">
+                        <div class="experience-media" data-reveal="left">
+                            <img src="kh.JPG" alt="Kolase pencapaian sertifikat Google, Microsoft, dan karya ilmiah Khaerul" class="experience-photo experience-photo-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="experience-meta" data-reveal="right" style="--reveal-delay:150ms">
+                            <p class="experience-index">03 / (Kelas 8 SMP — Sertifikasi Global)</p>
+                            <h3>Google &amp; Microsoft Certified via Coursera</h3>
+                            <p class="experience-role">Financial Aid Recipient</p>
+                            <p class="experience-desc">
+                                Mendaftar melalui program Financial Aid Coursera dan alhamdulillah diterima. Berhasil menyelesaikan dua kursus internasional dari institusi teknologi terkemuka dunia sebelum lulus SMP: Google <em>Introduction to AI</em> dan Microsoft <em>Introduction to Computers</em>.
+                            </p>
+                            <ul class="experience-tags">
+                                <li>Google AI</li>
+                                <li>Microsoft</li>
+                                <li>Coursera Verified</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════════════════════════
+             02 / GALLERY & CERTIFICATES CAROUSEL
+        ══════════════════════════════════════════ -->
+        <section id="gallery" class="process-section content-section" aria-labelledby="gallery-title">
+            <div class="section-heading">
+                <div>
+                    <p class="section-index" data-reveal="left">02 / Gallery &amp; Certs</p>
+                    <h2 id="gallery-title" data-reveal="blur" style="--reveal-delay:120ms">
+                        Moments<br/><span>&amp; Certs</span>
+                    </h2>
+                </div>
+                <p class="projects-intro" data-reveal="right" style="--reveal-delay:150ms">
+                    Geser untuk melihat sertifikat resmi dan dokumentasi sesi coding. Klik kartu mana pun untuk memperbesar.
+                </p>
+            </div>
+
+            <div data-reveal="zoom" style="--reveal-delay:200ms">
+                <div class="volunteer-carousel" id="galleryCarousel">
+                    <div class="volunteer-viewport" id="galleryViewport">
+                        <div class="volunteer-track" id="galleryTrack">
+                            <figure class="volunteer-slide">
+                                <button type="button" class="volunteer-image cert-surface" data-modal-src="Coursera-Sertif Google.png" data-modal-title="Google · Introduction to AI (Feb 2026)">
+                                    <img src="Coursera-Sertif Google.png" alt="Sertifikat Google — Introduction to AI" draggable="false" loading="lazy" decoding="async" class="img-contain">
+                                    <span class="volunteer-slide-number">01</span>
+                                    <span class="slide-caption">Google · Intro to AI</span>
+                                </button>
+                            </figure>
+
+                            <figure class="volunteer-slide">
+                                <button type="button" class="volunteer-image cert-surface" data-modal-src="Coursera-Sertif Microsoft.png" data-modal-title="Microsoft · Introduction to Computers (Jun 2026)">
+                                    <img src="Coursera-Sertif Microsoft.png" alt="Sertifikat Microsoft — Introduction to Computers" draggable="false" loading="lazy" decoding="async" class="img-contain">
+                                    <span class="volunteer-slide-number">02</span>
+                                    <span class="slide-caption">Microsoft · Computers</span>
+                                </button>
+                            </figure>
+
+                            <figure class="volunteer-slide">
+                                <button type="button" class="volunteer-image" data-modal-src="desain tanpa judul.jpg" data-modal-title="Galeri Coding · Project Design">
+                                    <img src="desain tanpa judul.jpg" alt="Project Design Session" draggable="false" loading="lazy" decoding="async">
+                                    <span class="volunteer-slide-number">03</span>
+                                    <span class="slide-caption">Project Design</span>
+                                </button>
+                            </figure>
+
+                            <figure class="volunteer-slide">
+                                <button type="button" class="volunteer-image" data-modal-src="2.jpg" data-modal-title="Galeri Coding · Terminal & GitHub">
+                                    <img src="2.jpg" alt="Terminal & GitHub Workflow" draggable="false" loading="lazy" decoding="async">
+                                    <span class="volunteer-slide-number">04</span>
+                                    <span class="slide-caption">Terminal &amp; GitHub</span>
+                                </button>
+                            </figure>
+
+                            <figure class="volunteer-slide">
+                                <button type="button" class="volunteer-image" data-modal-src="3.jpg" data-modal-title="Galeri Coding · Development Work">
+                                    <img src="3.jpg" alt="Development Work Session" draggable="false" loading="lazy" decoding="async">
+                                    <span class="volunteer-slide-number">05</span>
+                                    <span class="slide-caption">Development Work</span>
+                                </button>
+                            </figure>
+
+                            <figure class="volunteer-slide">
+                                <button type="button" class="volunteer-image" data-modal-src="4.jpg" data-modal-title="Galeri Coding · Mobile Testing">
+                                    <img src="4.jpg" alt="Mobile Testing Session" draggable="false" loading="lazy" decoding="async">
+                                    <span class="volunteer-slide-number">06</span>
+                                    <span class="slide-caption">Mobile Testing</span>
+                                </button>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="volunteer-controls">
+                        <div class="volunteer-dots" id="galleryDots" aria-label="Pilih foto galeri">
+                            <button type="button" class="is-selected" aria-label="Tampilkan slide 1" aria-current="true"></button>
+                            <button type="button" aria-label="Tampilkan slide 2"></button>
+                            <button type="button" aria-label="Tampilkan slide 3"></button>
+                            <button type="button" aria-label="Tampilkan slide 4"></button>
+                            <button type="button" aria-label="Tampilkan slide 5"></button>
+                            <button type="button" aria-label="Tampilkan slide 6"></button>
+                        </div>
+                        <div class="volunteer-arrows">
+                            <button type="button" class="volunteer-arrow" id="galleryPrev" aria-label="Slide sebelumnya" disabled>←</button>
+                            <button type="button" class="volunteer-arrow" id="galleryNext" aria-label="Slide berikutnya">→</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════════════════════════
+             03 / PROJECTS & PLATFORMS
+        ══════════════════════════════════════════ -->
+        <section id="proyek" class="projects-section content-section" aria-labelledby="projects-title">
+            <div class="projects-heading">
+                <div data-reveal="blur">
+                    <p class="section-index">03 / Project</p>
+                    <h2 id="projects-title">
+                        YANG PERNAH<br/><span>SAYA BUAT.</span>
+                    </h2>
+                </div>
+                <p class="projects-intro" data-reveal="right" style="--reveal-delay:150ms">
+                    Aplikasi nyata, platform edukasi publik, dan studio kreatif yang saya bangun.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- Project 01: RakAman.id (iPhone 16 Pro Max Mockup matching reference!) -->
+                <article class="project-card" data-reveal="tilt">
+                    <div class="project-phone-stage" aria-label="Cuplikan RakAman.id di iPhone 16 Pro Max">
+                        <div class="iphone-frame">
+                            <span class="iphone-btn iphone-btn-action" aria-hidden="true"></span>
+                            <span class="iphone-btn iphone-btn-vol-up" aria-hidden="true"></span>
+                            <span class="iphone-btn iphone-btn-vol-down" aria-hidden="true"></span>
+                            <span class="iphone-btn iphone-btn-power" aria-hidden="true"></span>
+                            <span class="iphone-btn iphone-btn-camera" aria-hidden="true"></span>
+
+                            <div class="iphone-screen">
+                                <div class="iphone-status" aria-hidden="true">
+                                    <span class="iphone-time">9:41</span>
+                                    <span class="iphone-island"></span>
+                                    <span class="iphone-icons">
+                                        <svg viewBox="0 0 18 12" width="17" height="11">
+                                            <rect x="0" y="8" width="3" height="4" rx="1"/>
+                                            <rect x="5" y="5.5" width="3" height="6.5" rx="1"/>
+                                            <rect x="10" y="3" width="3" height="9" rx="1"/>
+                                            <rect x="15" y="0" width="3" height="12" rx="1"/>
+                                        </svg>
+                                        <svg viewBox="0 0 16 12" width="15" height="11">
+                                            <path d="M8 2.2c2.4 0 4.6.9 6.2 2.5l1.3-1.3A10.6 10.6 0 0 0 8 .3 10.6 10.6 0 0 0 .5 3.4l1.3 1.3A8.7 8.7 0 0 1 8 2.2Zm0 3.7c1.4 0 2.7.5 3.6 1.4l1.3-1.3A7 7 0 0 0 8 4a7 7 0 0 0-4.9 2l1.3 1.3c.9-.9 2.2-1.4 3.6-1.4Zm0 3.6c.5 0 1 .2 1.3.5L8 11.3 6.7 10c.3-.3.8-.5 1.3-.5Z"/>
+                                        </svg>
+                                        <span class="iphone-battery"><span></span></span>
+                                    </span>
+                                </div>
+
+                                <div class="project-shots iphone-ui-stage">
+                                    <!-- Static RakAman.id App UI Illustration -->
+                                    <div class="project-screenshot rakaman-ui-slide" data-active="true" role="img" aria-label="Ilustrasi antarmuka aplikasi RakAman.id">
+                                        <div class="rk-head">
+                                            <div>
+                                                <small>SMART PANTRY</small>
+                                                <strong>RakAman.id</strong>
+                                            </div>
+                                            <span class="rk-live-badge">● LIVE</span>
+                                        </div>
+                                        <div class="rk-summary-card">
+                                            <span>Status Pelacakan</span>
+                                            <strong>3 Produk Aktif</strong>
+                                            <small>Notifikasi kedaluwarsa aktif</small>
+                                        </div>
+                                        <div class="rk-items">
+                                            <div class="rk-item">
+                                                <div class="rk-row">
+                                                    <span>🥛 Susu Segar</span>
+                                                    <b class="rk-warn">2 Hari</b>
+                                                </div>
+                                                <div class="rk-bar"><span style="width:82%"></span></div>
+                                            </div>
+                                            <div class="rk-item">
+                                                <div class="rk-row">
+                                                    <span>🍞 Roti Gandum</span>
+                                                    <b class="rk-ok">6 Hari</b>
+                                                </div>
+                                                <div class="rk-bar ok"><span style="width:45%"></span></div>
+                                            </div>
+                                            <div class="rk-item">
+                                                <div class="rk-row">
+                                                    <span>🥗 Sayur Organik</span>
+                                                    <b class="rk-safe">9 Hari</b>
+                                                </div>
+                                                <div class="rk-bar safe"><span style="width:24%"></span></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <span class="iphone-home" aria-hidden="true"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-info" data-reveal="up" style="--reveal-delay:250ms">
+                        <span class="project-number" aria-hidden="true">01</span>
+                        <p class="project-type">App Development · Live</p>
+                        <h3>RakAman.id</h3>
+                        <p class="project-desc">
+                            Aplikasi nyata pertama saya yang dapat diunduh — hasil kolaborasi bersama AI. Membantu pengguna menghitung dan menerima notifikasi tanggal kedaluwarsa produk untuk mengurangi <em>food waste</em> dan kerugian finansial sehari-hari. Dilengkapi karya tulis ilmiah pendukung.
+                        </p>
+                        <ul class="project-tags" aria-label="Kategori RakAman.id">
+                            <li>Real App</li>
+                            <li>AI Collaboration</li>
+                            <li>Anti Food Waste</li>
+                        </ul>
+                        <div class="project-cta-row">
+                            <a href="https://rak-aman-id-web-promosi.vercel.app" target="_blank" rel="noopener noreferrer" class="project-action-btn primary">
+                                Kunjungi App ↗
+                            </a>
+                            <a href="https://instagram.com/rakaman.id" target="_blank" rel="noopener noreferrer" class="project-action-btn">
+                                @rakaman.id
+                            </a>
+                            <a href="KARYA TULIS ILMIAH RakAman.id - Google Dokumen.pdf" target="_blank" rel="noopener noreferrer" class="project-action-btn">
+                                Baca PDF ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 02: Naskahpublik (Browser Mockup with Video Player!) -->
+                <article class="project-card" data-reveal="tilt">
+                    <div class="project-preview" aria-label="Video Profil Naskahpublik">
+                        <div class="project-browser-bar" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                            <small>naskahpublik.media</small>
+                        </div>
+                        <div class="project-shots video-stage">
+                            <video id="naskahVideo" controls playsinline preload="metadata" class="project-video">
+                                <source src="profile.mov" type="video/mp4">
+                                <source src="profile.mov" type="video/quicktime">
+                                Browser Anda tidak mendukung pemutar video HTML5.
+                            </video>
+                            <button type="button" class="video-custom-overlay" id="videoPlayOverlay" aria-label="Putar Video Profil Naskahpublik">
+                                <img src="Ikon.jpeg" alt="" class="video-poster-logo" aria-hidden="true">
+                                <span class="play-pulse-circle">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </span>
+                                <span class="play-overlay-text">Putar Video Profil</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="project-info" data-reveal="up" style="--reveal-delay:250ms">
+                        <span class="project-number" aria-hidden="true">02</span>
+                        <p class="project-type">Digital Platform &amp; Media Publik</p>
+                        <h3>Naskahpublik</h3>
+                        <p class="project-desc">
+                            Ruang edukasi digital dan platform berita publik yang berfokus pada pembahasan hukum publik, analisis kebijakan pemerintah, serta isu-isu sosial terkini. Visi kami: <em>"Mendorong literasi dan kesadaran berbangsa yang kritis, konstruktif, serta berbasis data dan realita sosial."</em>
+                        </p>
+                        <ul class="project-tags" aria-label="Kategori Naskahpublik">
+                            <li>Media Publik</li>
+                            <li>Hukum &amp; Kebijakan</li>
+                            <li>Literasi Sosial</li>
+                        </ul>
+                        <div class="project-cta-row">
+                            <a href="https://www.instagram.com/naskahpublik?dlrf=MWd5MDJrajBhOHlyMw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="project-action-btn primary">
+                                Instagram @naskahpublik ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 03: Dokumi (Vertical 9:16 Ad Video Player + Brand Logo) -->
+                <article class="project-card dokumi-card" data-reveal="tilt">
+                    <div class="project-reel-stage" aria-label="Video Iklan Dokumi">
+                        <div class="dokumi-reel-frame">
+                            <div class="project-browser-bar dokumi-reel-bar" aria-hidden="true">
+                                <span></span><span></span><span></span>
+                                <small>dokumi · iklan resmi</small>
+                            </div>
+                            <div class="project-shots video-stage dokumi-video-stage">
+                                <video id="dokumiVideo" controls playsinline preload="metadata" class="project-video dokumi-video">
+                                    <source src="Iklan.mp4" type="video/mp4">
+                                    Browser Anda tidak mendukung pemutar video HTML5.
+                                </video>
+                                <button type="button" class="video-custom-overlay dokumi-overlay" aria-label="Putar Iklan Dokumi">
+                                    <img src="Dokumi-ikon.png" alt="" class="video-poster-logo dokumi-poster-icon" aria-hidden="true">
+                                    <span class="play-pulse-circle dokumi-play-btn">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true">
+                                            <path d="M8 5v14l11-7z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="play-overlay-text">Putar Iklan Dokumi</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-info" data-reveal="up" style="--reveal-delay:250ms">
+                        <span class="project-number" aria-hidden="true">03</span>
+                        <p class="project-type">Android App · Offline Productivity</p>
+                        <div class="dokumi-brand-row">
+                            <img src="Dokumi-ikon.png" alt="Ikon aplikasi Dokumi" class="dokumi-mini-icon" loading="lazy" decoding="async">
+                            <div class="dokumi-wordmark-plate">
+                                <img src="logo.png" alt="Logo Dokumi — Tampil profesional, tanpa repot." class="dokumi-wordmark" loading="lazy" decoding="async">
+                            </div>
+                        </div>
+                        <h3 class="sr-only-heading">Dokumi</h3>
+                        <p class="project-desc">
+                            Aplikasi Android untuk membuat dokumen siap pakai — <strong>kwitansi</strong> (dengan nominal terbilang otomatis), <strong>nota/faktur</strong> (hitung total otomatis), serta <strong>surat pernyataan &amp; izin</strong> — cukup lewat formulir singkat lalu langsung jadi PDF rapi untuk disimpan atau dibagikan ke WhatsApp.
+                        </p>
+                        <p class="project-desc dokumi-desc-extra">
+                            Dirancang agar langsung pakai <strong>tanpa login</strong>, <strong>100% offline</strong> (semua data tersimpan lokal di HP), dan <strong>tanpa AI</strong>. Dilengkapi profil usaha otomatis (logo, alamat, tanda tangan), pilihan template desain, serta riwayat dokumen. Cocok untuk UMKM, pengurus RT, kos-kosan, hingga kebutuhan sehari-hari.
+                        </p>
+                        <ul class="project-tags dokumi-tags" aria-label="Kategori Dokumi">
+                            <li>Android App</li>
+                            <li>100% Offline</li>
+                            <li>Tanpa Login &amp; AI</li>
+                            <li>Kwitansi · Nota · Surat</li>
+                        </ul>
+                        <div class="project-cta-row">
+                            <a href="https://dokumi-pembelian.vercel.app" target="_blank" rel="noopener noreferrer" class="project-action-btn primary dokumi-cta-btn">
+                                Kunjungi Dokumi ↗
+                            </a>
+                            <a href="Dokumi Konsep dan Roadmap.pdf" target="_blank" rel="noopener noreferrer" class="project-action-btn">
+                                Konsep PDF ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 04: ahmd project and development (Browser Mockup with Carousel) -->
+                <article class="project-card" data-reveal="tilt">
+                    <div class="project-preview" aria-label="Cuplikan ahmd project and development">
+                        <div class="project-browser-bar" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                            <small>ahmd-project.dev</small>
+                        </div>
+                        <div class="project-shots" data-shot-slider>
+                            <div class="project-screenshot brand-showcase-slide" data-active="true">
+                                <img src="ahmd (1).jpg" alt="Logo ahmd project and development" loading="lazy" decoding="async">
+                            </div>
+                            <img data-active="false" src="desain tanpa judul.jpg" alt="Project Design di ahmd project" class="project-screenshot" loading="lazy" decoding="async">
+                            <img data-active="false" src="2.jpg" alt="Workflow GitHub & Terminal di ahmd project" class="project-screenshot" loading="lazy" decoding="async">
+
+                            <button type="button" class="project-shot-nav project-shot-prev" aria-label="Gambar sebelumnya">‹</button>
+                            <button type="button" class="project-shot-nav project-shot-next" aria-label="Gambar berikutnya">›</button>
+                            <div class="project-shot-dots">
+                                <button type="button" aria-label="Tampilkan gambar 1" aria-current="true"></button>
+                                <button type="button" aria-label="Tampilkan gambar 2" aria-current="false"></button>
+                                <button type="button" aria-label="Tampilkan gambar 3" aria-current="false"></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-info" data-reveal="up" style="--reveal-delay:250ms">
+                        <span class="project-number" aria-hidden="true">04</span>
+                        <p class="project-type">Creative Tech Studio</p>
+                        <h3>ahmd project &amp; development</h3>
+                        <p class="project-desc">
+                            Mengubah ide menjadi solusi digital inovatif. Berfokus pada fotografi, pengembangan web, dan proyek teknologi kreatif untuk mewujudkan visi dengan pendekatan modern, rapi, dan berdampak.
+                        </p>
+                        <ul class="project-tags" aria-label="Kategori ahmd project">
+                            <li>Photography</li>
+                            <li>Web Development</li>
+                            <li>Creative Tech</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ══════════════════════════════════════════
+             04 / CONTACT SECTION
+        ══════════════════════════════════════════ -->
+        <section id="kontak" class="contact-section" aria-labelledby="contact-title">
+            <div class="contact-decoration" data-parallax="0.25" aria-hidden="true">✳</div>
+            <p class="section-index" data-reveal="left">04 / Mari ngobrol</p>
+            <h2 id="contact-title" data-reveal="blur" style="--reveal-delay:120ms">
+                Lets Connect<br/><em>Contact</em><br/>Me<span>.</span>
+            </h2>
+            <p class="contact-lead" data-reveal="up" style="--reveal-delay:220ms">
+                Terbuka untuk kolaborasi di bidang teknologi, fotografi, maupun proyek digital kreatif lainnya.
+            </p>
+            <p class="social-label" data-reveal="up">Atau temukan saya di</p>
+
+            <ul class="social-grid" data-reveal="zoom" style="--reveal-delay:120ms">
+                <li style="animation-delay:0ms">
+                    <a class="social-card" href="mailto:ahmadproject49@gmail.com" aria-label="Kirim Email ke ahmadproject49@gmail.com">
+                        <span class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                        </span>
+                        <span class="social-text">
+                            <strong>Email</strong>
+                            <small>ahmadproject49@gmail.com</small>
+                        </span>
+                        <span class="social-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </li>
+
+                <li style="animation-delay:100ms">
+                    <button type="button" class="social-card copy-email-btn" id="copyEmailBtn" data-email="ahmadproject49@gmail.com" aria-label="Salin alamat email">
+                        <span class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                            </svg>
+                        </span>
+                        <span class="social-text">
+                            <strong id="copyEmailLabel">Salin Email</strong>
+                            <small>Klik untuk menyalin</small>
+                        </span>
+                        <span class="social-arrow" aria-hidden="true">⧉</span>
+                    </button>
+                </li>
+
+                <li style="animation-delay:200ms">
+                    <a class="social-card" href="https://instagram.com/ahmd.eeyjaa" target="_blank" rel="noopener noreferrer" aria-label="Instagram @ahmd.eeyjaa, buka di tab baru">
+                        <span class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.7.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/>
+                            </svg>
+                        </span>
+                        <span class="social-text">
+                            <strong>Instagram</strong>
+                            <small>@ahmd.eeyjaa</small>
+                        </span>
+                        <span class="social-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </li>
+
+                <li style="animation-delay:300ms">
+                    <a class="social-card" href="https://instagram.com/rakaman.id" target="_blank" rel="noopener noreferrer" aria-label="Instagram @rakaman.id, buka di tab baru">
+                        <span class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="m9 12 2 2 4-4"/>
+                            </svg>
+                        </span>
+                        <span class="social-text">
+                            <strong>RakAman.id</strong>
+                            <small>@rakaman.id</small>
+                        </span>
+                        <span class="social-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </li>
+
+                <li style="animation-delay:400ms">
+                    <a class="social-card" href="https://www.instagram.com/naskahpublik?dlrf=MWd5MDJrajBhOHlyMw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram @naskahpublik, buka di tab baru">
+                        <span class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/>
+                                <path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/>
+                            </svg>
+                        </span>
+                        <span class="social-text">
+                            <strong>Naskahpublik</strong>
+                            <small>@naskahpublik</small>
+                        </span>
+                        <span class="social-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" data-reveal="up">
+        <span>AE<span class="brand-dot">.</span> / PORTOFOLIO+ 5.6</span>
+        <span>© 2026 KHAERUL AHMAD EJASAPUTRA · AHMD PROJECT</span>
+        <a href="#top">Kembali ke atas ↑</a>
+    </footer>
+
+</body>
+</html>
